@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: fastberry
-  version: "0.5.0"
+  version: "1.0.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/fastberry-${{ version }}.tar.gz
-  sha256: a99a85b97f6abc7120a2a3da72790e671b2aa42f69c1ba99dde942c374fbde5d
+  sha256: 3ca66cc72b1e1097a2e591ab46382e2a187dd6c1ade138b2a71cad0e5dd3eddd
 
 build:
   number: 0
